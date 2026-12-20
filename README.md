@@ -1,0 +1,1 @@
+Teggram: Node.js 18+. Start: node server.js. Deploy as a Node web service, build npm install, start node server.js. HTTPS is needed for microphone. Create a room and share its link. Demo only: anyone with the link can read and send; messages are stored in server memory and lost on restart. Not a secure private messenger.
